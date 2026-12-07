@@ -3,3 +3,9 @@ name = "SigmaOS-iloveapi"
 version = "0.1.0"
 category = "api-tools"
 description = "SigmaOS iLoveAPI — API client and testing component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
