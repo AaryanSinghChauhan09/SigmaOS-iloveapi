@@ -33,15 +33,30 @@ pub struct ComponentRegistry {
 }
 
 impl ComponentRegistry {
-    pub fn new() -> Self { Self { components: Vec::new() } }
+    pub fn new() -> Self {
+        Self {
+            components: Vec::new(),
+        }
+    }
 
-    pub fn register(&mut self, id: impl Into<String>, name: impl Into<String>) -> Result<(), ComponentError> {
+    pub fn register(
+        &mut self,
+        id: impl Into<String>,
+        name: impl Into<String>,
+    ) -> Result<(), ComponentError> {
         let id = id.into();
-        if id.is_empty() { return Err(ComponentError::InvalidId(id)); }
+        if id.is_empty() {
+            return Err(ComponentError::InvalidId(id));
+        }
         if self.components.iter().any(|c| c.id == id) {
             return Err(ComponentError::Duplicate(id));
         }
-        self.components.push(Component { id, name: name.into(), enabled: true, status: ComponentStatus::Inactive });
+        self.components.push(Component {
+            id,
+            name: name.into(),
+            enabled: true,
+            status: ComponentStatus::Inactive,
+        });
         Ok(())
     }
 
@@ -50,16 +65,23 @@ impl ComponentRegistry {
     }
 
     pub fn activate(&mut self, id: &str) -> Result<(), ComponentError> {
-        self.components.iter_mut()
+        self.components
+            .iter_mut()
             .find(|c| c.id == id)
             .map(|c| c.status = ComponentStatus::Active)
             .ok_or_else(|| ComponentError::NotFound(id.to_string()))
     }
 
-    pub fn list(&self) -> &[Component] { &self.components }
+    pub fn list(&self) -> &[Component] {
+        &self.components
+    }
 }
 
-impl Default for ComponentRegistry { fn default() -> Self { Self::new() } }
+impl Default for ComponentRegistry {
+    fn default() -> Self {
+        Self::new()
+    }
+}
 
 #[cfg(test)]
 mod tests {
