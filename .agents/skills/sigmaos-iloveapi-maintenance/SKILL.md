@@ -1,6 +1,6 @@
 ---
 name: sigmaos-iloveapi-maintenance
-description: Maintain SigmaOS-iloveapi (system): SigmaOS iLoveAPI — API client and testing component
+description: "Maintain SigmaOS-iloveapi (system): SigmaOS iLoveAPI — API client and testing component"
 ---
 
 # SigmaOS-iloveapi Maintenance & Parity Skill
