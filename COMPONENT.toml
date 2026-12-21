@@ -2,7 +2,7 @@
 name = "SigmaOS-iloveapi"
 version = "0.1.0"
 category = "api-tools"
-description = "SigmaOS iLoveAPI — API client and testing component"
+description = "iLoveAPI client library"
 
 [consolidation]
 status = "consolidated"

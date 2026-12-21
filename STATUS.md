@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS iLoveAPI — API client and testing component
+- **Description:** iLoveAPI client library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-iloveapi` · Version `0.1.0` · Kind `-iloveapi` · Category `api-tools`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
