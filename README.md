@@ -1,6 +1,6 @@
 # SigmaOS-iloveapi
 
-- **Description:** SigmaOS iLoveAPI — API client and testing component
+- **Description:** iLoveAPI client library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
