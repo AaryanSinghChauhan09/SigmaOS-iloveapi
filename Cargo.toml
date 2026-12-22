@@ -3,7 +3,7 @@ name = "sigmaos_iloveapi"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS iLoveAPI — API client and testing component"
+description = "iLoveAPI client library"
 
 [[bin]]
 name = "iloveapi"
