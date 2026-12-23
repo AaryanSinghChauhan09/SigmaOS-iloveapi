@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-iloveapi"
 version = "0.1.0"
-category = "api-tools"
+category = "Applications"
 description = "iLoveAPI client library"
 language = "rust"
 license = "GPL-3.0-or-later"
