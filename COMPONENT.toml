@@ -3,6 +3,7 @@ name = "SigmaOS-iloveapi"
 version = "0.1.0"
 category = "api-tools"
 description = "iLoveAPI client library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
